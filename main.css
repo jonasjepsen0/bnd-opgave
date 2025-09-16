@@ -1,0 +1,173 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #111029;
+    color: white;
+    line-height: 1.6;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo{
+    height: 50px;
+}
+
+nav a{
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #2cd1c7;
+}
+
+.sticky{
+  position: sticky;
+  top: 0;
+  background-color: #111029;
+}
+
+.img1 img{
+width: 100%;
+display: block;
+}
+
+h1{
+    text-align: center;
+    color: #2cd1c7;
+    margin: 40px;
+}
+
+h2{
+    color: #2cd1c7;
+}
+
+.members{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.member{
+    text-align: center;
+    width: 200px;
+}
+
+.member h3{
+    color: #2cd1c7;
+    text-align: left;
+}
+
+.member img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.member p{
+    text-align: left;
+}
+
+.member a{
+    color: #2cd1c7;
+    text-decoration: none;
+}
+
+.member a:hover{
+    text-decoration: underline;
+}
+
+.skull{
+    text-align: center;
+    margin: 40px;
+}
+
+.skull img{
+    width: 80px;
+}
+
+.features{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 50px;
+    margin-bottom: 100px;
+}
+
+.feature{
+    width: 45%;
+    min-width: 280px;
+}
+
+.feature img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.feature a{
+    color: #2cd1c7;
+    text-decoration: none;
+    max-width: 100px;
+}
+
+.feature a:hover{
+    text-decoration: underline;
+}
+
+.subscribe{
+    background-color: #111029;
+    text-align: center;
+    padding: 30px;
+}
+
+.subscribe input[type="text"],
+.subscribe input[type="email"]{
+    width: 250px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.subscribe button{
+    padding: 10px 20px;
+    background: #2cd1c7;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 50px;
+    background: #1e1c47;
+}
+
+footer .subscribe{
+    max-width: 600px;
+}
+
+.footerlogo{
+    height: 250px;
+    max-width: 650px;
+}
+
+footer h2{
+    color: #2cd1c7;
+    margin: 0;
+    text-align: center;
+}
+
+.video{
+    display: flex;
+    justify-content: center;
+}
